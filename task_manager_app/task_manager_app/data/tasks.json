@@ -1,0 +1,17 @@
+[
+    {
+        "name": "buy groceries",
+        "description": "milk,eggs,bread,",
+        "priority": "High"
+    },
+    {
+        "name": "finish report",
+        "description": "prepare Q3 earnings",
+        "priority": "Medium"
+    },
+    {
+        "name": "call customer",
+        "description": "discuss project status",
+        "priority": "Low"
+    }
+]
